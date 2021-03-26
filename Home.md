@@ -4,7 +4,7 @@
 * cascade training: how to install and create a working haar-cascade model
 * sample datasets and results of some functions in this method. 
 
-## Below are two images represented. One of them is the result of the accuracy testing, the other one is a cutout of what the bounding box covers.
+## Result of the accuracy testing, and a cutout of what the bounding box covers:
 
 ![example-image_](https://user-images.githubusercontent.com/39916843/112592110-b81fbb00-8e05-11eb-828f-e129d4275955.jpg)
 <p align="center">
