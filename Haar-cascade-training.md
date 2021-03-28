@@ -47,7 +47,6 @@ Now, annotations (bounding boxes) have to be drawn on the positive images. We'll
     * -w -h: width and height of the bounding box to be generated. If you choose this higher than 50, the time to train the cascade model will increase exponentially.
     * -num 4030: Number of objects in total (not amount of images). Just put a high value in this position. It will be limited to the amount of objects you have annoted in '4.', so it doesn't really matter.
     * -vec pos.vec: output .vec-file
-
  &nbsp;
 ### 6. Train cascade
 * Make sure you have opened PyCharm, accesed the Terminal (below in the window) and are ready to enter a command!
