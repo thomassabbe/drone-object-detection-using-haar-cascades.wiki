@@ -53,7 +53,7 @@ Now, annotations (bounding boxes) have to be drawn on the positive images. We'll
 * Create a folder 'cascade' in the root folder of your project.
 * Finally, we will train our model. This is a really important step ofcourse so I'll try to document this thoroughly.
 Enter the command below, after you've altered some parameters.
-`<%YOUR_PATH_TO_YOUR_OPENCV-FOLDER%\opencv\build\x64\vc15\bin\opencv_traincascade.exe -data cascade/ -vec pos.vec -precalcValBufSize 6000 -precalcIdxBufSize 6000 -bg bg.txt -w 50 -h 50 -numPos 1875 -numNeg 3750 -numStages 7>`
+`<%YOUR_PATH_TO_YOUR_OPENCV-FOLDER%\opencv\build\x64\vc15\bin\opencv_traincascade.exe -data cascade/ -vec pos.vec -precalcValBufSize 6000 -precalcIdxBufSize 6000 -bg bg.txt -w 25 -h 25 -numPos 1875 -numNeg 3750 -numStages 7>`
     * -data cascade/: output folder in your root folder where the cascade.xml should be generated.
     * -vec pos.vec: explained earlier
     * -precalcValBufSize 6000 -precalcIdxBufSize 6000: to accelerate the proces, you can allocate more ram to the process. Be careful though, do NOT let the sum these values be equal to the total amount of dedicated RAM you have!
