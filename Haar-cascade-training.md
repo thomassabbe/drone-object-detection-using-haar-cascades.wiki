@@ -42,9 +42,9 @@ Now, annotations (bounding boxes) have to be drawn on the positive images. We'll
 * Make sure you have opened PyCharm, accesed the Terminal (below in the window) and are ready to enter a command!
 * Now, open the pos.txt file and check if the slashes are backward '\', and not forward ('/').
 * Use the pos.txt file to generate a vector file, which can be used by the 'train_cascade' program.
-`<%YOUR_PATH_TO_YOUR_OPENCV-FOLDER%\opencv\build\x64\vc15\bin\opencv_createsamples.exe -info pos.txt -w 50 -h 50 -num 4030 -vec pos.vec>`
+`<%YOUR_PATH_TO_YOUR_OPENCV-FOLDER%\opencv\build\x64\vc15\bin\opencv_createsamples.exe -info pos.txt -w 25 -h 25 -num 4030 -vec pos.vec>`
     * -info pos.txt: the filename you've generated under 4.
-    * -w -h: width and height of the bounding box to be generated. If you choose this higher than 50, the time to train the cascade model will increase exponentially.
+    * -w -h: width and height of the bounding box to be generated. If you choose this higher than 25, the time to train the cascade model will increase significantly.
     * -num 4030: Number of objects in total (not amount of images). Just put a high value in this position. It will be limited to the amount of objects you have annoted in '4.', so it doesn't really matter.
     * -vec pos.vec: output .vec-file
  &nbsp;
@@ -58,7 +58,7 @@ Enter the command below, after you've altered some parameters.
     * -vec pos.vec: explained earlier
     * -precalcValBufSize 6000 -precalcIdxBufSize 6000: to accelerate the proces, you can allocate more ram to the process. Be careful though, do NOT let the sum these values be equal to the total amount of dedicated RAM you have!
     * -bg bg.txt: explained earlier
-    * -w 50, -h 50: Has to be the same as in '5.'.
+    * -w 25, -h 25: Has to be the same as in '5.'.
     * -numPos 1875: Cannot be a higher number than the amount of vectors generated in pos.vec! It is recommended to use that number deducted by 30.
     * -numNeg 3750: Recommended to have double the amount of negative images, as there are positive vectors! Can be equal but there may be a degraded result.
     * -numStages 7: Start with a low number (5/6). This is the amount of stages given to train your model. The lower this number, the more undertrained your model will be (a lot of false detections). Choose this number too high, and you'll see that no object will be detected, and that the calculation time will take extremely long. My computer took 4 days to render 7 stages, with a bounding box size of 50 pixels... The advantage is that after every stage, your progress is saved. You can always continue on later on. 
