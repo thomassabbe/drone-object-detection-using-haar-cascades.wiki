@@ -7,4 +7,4 @@ To achieve these results, I used the sample data provided inside the repository.
 [![Detection in own environment of object and color](http://img.youtube.com/vi/_y5XZsLAIN8/0.jpg)](http://img.youtube.com/vi/_y5XZsLAIN8 "Detection in own environment of object and color")
 ### 2. Drone vision & color detection in test environment
 ![](name-of-giphy.gif)
-[![Test Room Footage of Object and Color Detection](https://www.youtube.com/watch?v=_y5XZsLAIN8/0.jpg)](https://www.youtube.com/watch?v=_y5XZsLAIN8 "Test Room Footage of Object and Color Detection")
+[![Test Room Footage of Object and Color Detection](https://www.youtube.com/watch?v=_y5XZsLAIN8/0.jpg)](http://img.youtube.com/vi/_y5XZsLAIN8 "Test Room Footage of Object and Color Detection")
