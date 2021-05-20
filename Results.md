@@ -7,8 +7,11 @@ To achieve these results, I used the sample data provided inside the repository.
 ### 2. Drone Vision
 ![](https://media.giphy.com/media/KeUr24s0L5e84K5qS4/giphy.gif)
  &nbsp;
-### 3. Data augmentation
+
+### 3. Drone vision & color detection in own environment
 ![](name-of-giphy.gif)
  &nbsp;
-### 4. & 5.: Accuracy of haar-cascade model and color detection.
+[![Detection in own environment of object and color](https://youtu.be/_y5XZsLAIN8/0.jpg)](https://youtu.be/_y5XZsLAIN8 "Detection in own environment of object and color")
+### 4. & 5.: Drone vision & color detection in test environment
 ![](name-of-giphy.gif)
+[![Test Room Footage of Object and Color Detection](https://www.youtube.com/watch?v=_y5XZsLAIN8/0.jpg)](https://www.youtube.com/watch?v=_y5XZsLAIN8 "Test Room Footage of Object and Color Detection")
