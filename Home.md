@@ -6,7 +6,7 @@
 
 ## Result of the accuracy testing, and a cutout of what the bounding box covers:
 
-![example-image_](https://user-images.githubusercontent.com/39916843/112592110-b81fbb00-8e05-11eb-828f-e129d4275955.jpg)
+![example-image_](https://user-images.githubusercontent.com/39916843/119021475-c15d7c00-b99f-11eb-9cb0-cde6e4ef2d8d.png)
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/39916843/112592111-b8b85180-8e05-11eb-9d13-a26c3a199a2d.jpg" />
+  <img src="https://user-images.githubusercontent.com/39916843/119021475-c15d7c00-b99f-11eb-9cb0-cde6e4ef2d8d.png" />
 </p>
