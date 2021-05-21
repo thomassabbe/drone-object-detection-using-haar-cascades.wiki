@@ -2,6 +2,8 @@
 
 ### You'll find the following articles in this wiki:
 * cascade training: how to install and create a working haar-cascade model
+* Full written tutorial on how to use the whole repository.
+* Video results
 * sample datasets and results of some functions in this method. 
 
 ## Result of the accuracy testing, and a cutout of what the bounding box covers:
