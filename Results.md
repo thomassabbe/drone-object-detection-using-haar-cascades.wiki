@@ -1,4 +1,4 @@
-# General results of the four functions
+# General results of color and object detection
 To achieve these results, I used the sample data provided inside the repository.
  &nbsp;
 ### 1. Drone vision & color detection in own environment
