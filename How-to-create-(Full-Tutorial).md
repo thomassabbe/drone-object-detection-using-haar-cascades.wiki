@@ -36,8 +36,11 @@ _If you wish to detect other objects (than a cross), please use another cascade.
 Result: 
 
 ![example-image_](https://user-images.githubusercontent.com/39916843/119108193-3cff0d80-ba20-11eb-912f-50715646fff1.png)
+
 _(This is console output when running the script.)_
+
 ![example-image_](https://user-images.githubusercontent.com/39916843/119108324-5e5ff980-ba20-11eb-8239-9415b80e0162.png)
+
 _(This is text output from 'accuracy_results.txt')_
 
 &nbsp;
